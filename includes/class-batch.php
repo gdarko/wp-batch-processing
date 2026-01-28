@@ -50,7 +50,7 @@ abstract class WP_Batch {
 	 * Data store of batch items
 	 * @var WP_Batch_Item[]
 	 */
-	protected $items = array();
+	public $items = array();
 
 	/**
 	 * Initialize
